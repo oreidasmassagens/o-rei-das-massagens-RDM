@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O REI DAS MASSAGENS RDM</title>
+    <style>
+        :root {
+            --primary: #ffcc00; /* Amarelo Ouro */
+            --bg: #000000;
+            --card-bg: #111111;
+            --text: #ffffff;
+        }
+
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg); color: var(--text); margin: 0; text-transform: uppercase; }
+
+        /* Barra de Anúncio Superior */
+        .announcement-bar {
+            background-color: var(--primary);
+            color: #000;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        header { padding: 40px 20px; text-align: center; border-bottom: 1px solid #222; }
+        
+        /* NOVO TÍTULO ATUALIZADO */
+        .logo-container h1 { 
+            font-size: clamp(30px, 6vw, 55px); 
+            margin: 0; 
+            font-weight: 900; 
+            color: var(--primary); 
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+        .crown-icon { font-size: 40px; margin-bottom: 10px; }
+
+        /* Foto de Impacto Circulada */
+        .hero-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            background: radial-gradient(circle, #1a1a1a 0%, #000 80%);
+        }
+
+        .main-photo-circle {
+            width: 320px;
+            height: 320px;
+            background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 50%;
+            border: 10px solid var(--primary); /* Círculo Amarelo Ouro Grosso */
+            box-shadow: 0 0 40px rgba(255, 204, 0, 0.3);
+            transition: 0.4s;
+        }
+        .main-photo-circle:hover { transform: scale(1.05) rotate(2deg); }
+
+        .container { max-width: 1200px; margin: auto; padding: 40px 20px; }
+        .store-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+        /* Cards de Serviço */
+        .product-card { background: var(--card-bg); border: 2px solid #222; transition: 0.3s; }
+        .product-card:hover { border-color: var(--primary); }
+
+        .product-img { height: 320px; background-size: cover; background-position: center; border-bottom: 2px solid #222; }
+        .img-massagem { background-image: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80'); }
+        .img-relax { background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80'); filter: sepia(0.4) brightness(1.1); }
+
+        .product-info { padding: 30px; }
+        .product-info h3 { margin: 0; font-size: 22px; font-weight: 900; }
+        
+        .price-box { margin-top: 15px; }
+        .old-price { color: #555; text-decoration: line-through; display: block; font-size: 16px; }
+        .new-price { color: var(--primary); font-size: 35px; font-weight: 900; }
+
+        .btn-buy {
+            display: block;
+            background: var(--primary);
+            color: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        .btn-buy:hover { background: #fff; transform: translateY(-3px); }
+
+        /* Rodapé Estilo Glitch */
+        footer {
+            background: #000;
+            padding: 100px 20px;
+            border-top: 3px solid var(--primary);
+            text-align: center;
+        }
+
+        .contact-box p { font-weight: 900; margin-bottom: 20px; letter-spacing: 2px; }
+        .contact-link { 
+            color: var(--primary); 
+            font-size: clamp(16px, 4vw, 26px); 
+            text-decoration: none; 
+            font-weight: 900;
+            border: 3px solid var(--primary);
+            padding: 15px 30px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .contact-link:hover { background: var(--primary); color: #000; }
+
+    </style>
+</head>
+<body>
+
+    <div class="announcement-bar">👑 O REINO DAS MASSAGENS - AGENDAMENTOS VIA WHATSAPP 👑</div>
+
+    <header>
+        <div class="crown-icon">👑</div>
+        <div class="logo-container">
+            <h1>O REI DAS MASSAGENS RDM</h1>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="main-photo-circle"></div>
+    </section>
+
+    <div class="container">
+        <div class="store-grid">
+            
+            <div class="product-card">
+                <div class="product-img img-massagem"></div>
+                <div class="product-info">
+                    <h3>SESSÃO DE MASSAGENS</h3>
+                    <div class="price-box">
+                        <div class="new-price">R$ 80,00</div>
+                    </div>
+                    <a href="https://api.whatsapp.com/send?phone=5518997215017&text=Olá! Quero agendar a Sessão de Massagens de R$ 80." target="_blank" class="btn-buy">RESERVAR AGORA</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img img-relax"></div>
+                <div class="product-info">
+                    <h3>RELAXAMENTO COMPLETO</h3>
+                    <div class="price-box">
+                        <span class="old-price">R$ 119,99</span>
+                        <div class="new-price">R$ 79,99</div>
+                    </div>
+                    <a href="https://api.whatsapp.com/send?phone=5518997215017&text=Quero o Relaxamento Completo na promoção de R$ 79,99!" target="_blank" class="btn-buy">APROVEITAR OFERTA</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p style="margin-bottom: 30px; font-weight: 900; letter-spacing: 1px;">PRECISA DE AJUDA? FALE COM O REI</p>
+        <a href="https://api.whatsapp.com/send?phone=5518997215017" target="_blank" class="contact-link">
+            WHATSAPP: (18) 99721-5017
+        </a>
+        <p style="color: #444; margin-top: 50px; font-size: 11px; font-weight: 900;">
+            © 2026 O REI DAS MASSAGENS RDM - BIRIGUI SP
+        </p>
+    </footer>
+
+</body>
+</html>
